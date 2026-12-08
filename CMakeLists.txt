@@ -13,3 +13,5 @@ add_compile_options(-include "${PROJECT_SOURCE_DIR}/leetcode_common.h")
 # 自动收集所有题目 cpp，新题不用再手改 CMakeLists
 file(GLOB_RECURSE LEETCODE_SOURCES CONFIGURE_DEPENDS
         "${PROJECT_SOURCE_DIR}/leetcode/editor/cn/*.cpp")
+add_executable(new_target leetcode/editor/cn/[70]爬楼梯.cpp
+        leetcode/editor/cn/[70]爬楼梯.cpp)

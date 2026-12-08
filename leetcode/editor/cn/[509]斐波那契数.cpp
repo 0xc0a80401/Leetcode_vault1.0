@@ -62,7 +62,7 @@
 //         for (int i = 2; i <= n; ++i) {
 //             int sum=dp[0]+dp[1];
 //             dp[0]=dp[1];
-//             dp[1]=sum;
+//             dp[1]=sum;//🦖 相当于滚动维护两个变量。
 //         }
 //         return dp[1];
 //
