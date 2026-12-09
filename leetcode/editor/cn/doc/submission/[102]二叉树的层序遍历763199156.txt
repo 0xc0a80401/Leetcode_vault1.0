@@ -1,0 +1,84 @@
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     TreeNode *left;
+ *     TreeNode *right;
+ *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+ * };
+ */
+// class Solution {
+// public:
+//     vector<vector<int>> levelOrder(TreeNode* root) {
+//         /*
+//         队列是 BFS 的核心，作用：
+//         - 保存**待访问的树节点指针**；
+//         - 保证顺序：先进先出，实现从左往右；
+//         - 每一轮循环开始前，队列里刚好就是**当前这一层全部节点**。
+//          */
+//         queue<TreeNode*> que;
+//         if (root!=nullptr)
+//             que.push(root);
+//         /*
+//         `vec` 是**单层容器**：
+//         - 每一层新开一个 `vec`；
+//         - 把当前层所有节点的值依次塞进去；
+//         - 一层遍历完成后，这个 vec 就代表这一层的结果。
+//         */
+//         vector<vector<int>> res;
+//         while (!que.empty()) {
+//             int size=que.size();
+//             vector<int> vec;
+//             for (int i = 0; i < size; ++i) {
+//                 TreeNode* node=que.front();
+//                 que.pop();
+//                 vec.push_back(node->val);
+//                 if (node->left) {
+//                     que.push(node->left);
+//                 }
+//                 if (node->right) {
+//                     que.push(node->right);
+//                 }
+//             }
+//             //每一轮循环开始前，队列里刚好就是**当前这一层全部节点**。一层收集完回到vec
+//             res.push_back(vec);
+//         }
+//         return res;
+//      }
+// };
+
+//法二 是**DFS（深度优先）但是带上深度标记，按深度分组**，最后结果刚好和层序一样。class Solution {
+class Solution {
+public:
+    void order(TreeNode* cur, vector<vector<int>>& result, int depth)
+    {
+        //- `cur`：当前走到的节点
+        //- `result`：最终二维结果，传引用，直接修改，不用拷贝
+        //- `depth`：当前这个节点在第几层（从 0 开始）
+        if (cur == nullptr) return;
+        /*
+        - `result.size()`：现在已经存了多少层；
+        - `depth`：当前节点属于第几层；
+        - 如果相等：说明**这一层还没有创建数组**，新建一个空的一维 vector 给这一层。
+         */
+        if (result.size() == depth)
+            result.push_back(vector<int>());
+        //把当前节点的值，放到它对应深度那一层的数组里。
+        result[depth].push_back(cur->val);
+        //先递归左孩子（深度 + 1），再递归右孩子（深度 + 1）。虽然是一路往左下钻（DFS），但是每个节点都知道自己属于第几层，值会被放到对应的层数组里。
+        order(cur->left, result, depth + 1);
+        order(cur->right, result, depth + 1);
+    }
+    vector<vector<int>> levelOrder(TreeNode* root) {
+        vector<vector<int>> result;
+        int depth = 0;
+        order(root, result, depth);
+        return result;
+    }
+};
+
+
+//runtime:0 ms
+//memory:16.6 MB
