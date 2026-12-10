@@ -56,7 +56,7 @@ public:
         vector<vector<int>> res;
         while (!queue.empty()) {
             int size=queue.size();
-            vector<int> vec;
+            vector<int> vec;//! vec is in while so it will be self destrotied;
             for (int i = 0; i < size; ++i) {
                 TreeNode* m=queue.front();
                 queue.pop();
