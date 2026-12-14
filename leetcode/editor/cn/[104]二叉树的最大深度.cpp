@@ -48,7 +48,7 @@
  */
 class Solution {
 public:
-    int minDepth(TreeNode* root) {
+    int maxDepth(TreeNode* root) {
         queue<TreeNode*> que;
         if (root!=nullptr) {
             que.push(root);
