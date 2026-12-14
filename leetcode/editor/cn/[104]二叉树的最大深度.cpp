@@ -46,35 +46,27 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
-//法一递归：深度 = max(左子树, 右子树) + 1
 class Solution {
 public:
-    int maxDepth(TreeNode* root) {
-        if (root == nullptr) return 0;
-        return max(maxDepth(root->left), maxDepth(root->right)) + 1;
+    int minDepth(TreeNode* root) {
+        queue<TreeNode*> que;
+        if (root!=nullptr) {
+            que.push(root);
+
+        }
+        int deepdeep=0;
+        while (!que.empty()) {
+            int size=que.size();
+            deepdeep++;
+            for (int i = 0; i < size; ++i) {
+                TreeNode* m=que.front();
+                que.pop();
+                if (m->left) que.push(m->left);
+                if (m->right) que.push(m->right);
+            }
+        }
+//
+        return deepdeep;
     }
 };
-
-//法二BFS：逐层计数，数完所有层 = 最大深度
-//（原文件是 111 最小深度的代码，去掉早返回后恰好算成最大深度，函数名却是 minDepth，已修正）
-// class Solution {
-// public:
-//     int maxDepth(TreeNode* root) {
-//         if (root == nullptr) return 0;
-//         queue<TreeNode*> que;
-//         que.push(root);
-//         int depth = 0;
-//         while (!que.empty()) {
-//             int size = que.size();   // 每层重新取，放 while 外只能快照一次
-//             depth++;
-//             for (int i = 0; i < size; ++i) {
-//                 TreeNode* m = que.front();
-//                 que.pop();
-//                 if (m->left) que.push(m->left);
-//                 if (m->right) que.push(m->right);
-//             }
-//         }
-//         return depth;
-//     }
-// };
 //leetcode submit region end(Prohibit modification and deletion)

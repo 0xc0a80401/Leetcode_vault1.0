@@ -50,31 +50,93 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
-//法一BFS：每层取 size，边出队边累加
+// class Solution {
+// public:
+//     vector<double> averageOfLevels(TreeNode* root) {
+//         vector<vector<int>> res;
+//         vector<double> res0;
+//         queue<TreeNode*> que;
+//         if (root!=nullptr) {
+//             que.push(root);
+//         }
+//
+//         while (!que.empty()) {
+//             //🦖每一层重新获取！不能放在外面！！！
+//             int size=que.size();
+//             vector<int> vec;
+//             for (int i = 0; i < size; ++i) {
+//                 TreeNode* m=que.front();
+//                 que.pop();
+//                 vec.push_back(m->val);
+//                 if (m->left) {
+//                     que.push(m->left);
+//                 }
+//                 if (m->right) {
+//                     que.push(m->right);
+//                 }
+//             }
+//             /**
+//              * 🦖上古方法
+//              */
+//             // long long sum0=0;
+//             // int size0=0;
+//             // while (!vec.empty()) {
+//             //     sum0+=vec.back();
+//             //     vec.pop_back();
+//             //     size0++;
+//             // }
+//             // double ans=double(sum0)/size0;
+//             // res0.push_back(ans);
+//             // sum0=0;
+//             // size0=0;
+//             /*
+//              * 🦖新方法
+//              */
+//             long long sum0=0;
+//             for (int val : vec) {
+//                 sum0 += val;
+//             }
+//             double ans = static_cast<double>(sum0) / vec.size();//🦖新鲜转换，包括数组 哈希表 哈希集合
+//             res0.push_back(ans);
+//         }
+//         return res0;
+//     }
+// };
+
+
+
+//way 2
+
 class Solution {
 public:
     vector<double> averageOfLevels(TreeNode* root) {
-        vector<double> res;
+        vector<vector<int>> res;
+        vector<double> res0;
         queue<TreeNode*> que;
-        if (root != nullptr) {
+        if (root!=nullptr) {
             que.push(root);
         }
+
         while (!que.empty()) {
             //🦖每一层重新获取！不能放在外面！！！
-            int size = que.size();
-            long long sum = 0;
+            int size=que.size();
+            double sum=0;//----
+            vector<int> vec;
             for (int i = 0; i < size; ++i) {
-                TreeNode* m = que.front();
+                TreeNode* m=que.front();
                 que.pop();
-                //🦖求和只读遍历：别用 while + pop_back 把 vec 吃空
-                sum += m->val;
-                if (m->left) que.push(m->left);
-                if (m->right) que.push(m->right);
+                vec.push_back(m->val);
+                sum+=m->val;//-----
+                if (m->left) {
+                    que.push(m->left);
+                }
+                if (m->right) {
+                    que.push(m->right);
+                }
             }
-            //🦖先 static_cast 再除，整数除法会把小数截断
-            res.push_back(static_cast<double>(sum) / size);
+            res0.push_back(sum/vec.size());//----
         }
-        return res;
+        return res0;
     }
 };
 
