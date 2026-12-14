@@ -27,20 +27,25 @@
 // };
 //法二迭代
 //前序原版：根、左、右  如果改成：根、右、左，再把整个结果反转，就得到：左、右、根，也就是后序。
-vector<int> postorderTraversal(TreeNode* root) {
+class Solution {
+public:
+    vector<int> postorderTraversal(TreeNode* root) {
     stack<TreeNode*> st;
     vector<int> result;
     if (root==nullptr)
-        return result;
+      return result;
     st.push(root);
     while (!st.empty()) {
-        auto node = st.top();
-        st.pop();
-        result.push_back(node->val);
-        // 先压左，再压右 → 弹出顺序：根、右、左
-        if (node->left) st.push(node->left);
-        if (node->right) st.push(node->right);
+          auto node = st.top();
+          st.pop();
+          result.push_back(node->val);
+          // 先压左，再压右 → 弹出顺序：根、右、左
+          if (node->left) st.push(node->left);
+          if (node->right) st.push(node->right);
     }
     reverse(result.begin(), result.end());
     return result;
-}
+   }
+};
+
+//leetcode submit region end(Prohibit modification and deletion)
