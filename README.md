@@ -4,7 +4,7 @@
 
 # LeetCode Vault 1.1
 
-**C++ 题解 · 算法笔记 · 21 题 · 17 只恐龙 🦖**
+**C++ 题解 · 算法笔记 · 21 题 · 15 只恐龙 🦖**
 
 [![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![CMake](https://img.shields.io/badge/CMake-4.x-064F8C?style=for-the-badge&logo=cmake&logoColor=white)](https://cmake.org/)
@@ -14,7 +14,7 @@
 
 [![Problems](https://img.shields.io/badge/Problems-21-36BCF7?style=flat-square)](#-刷题进度)
 [![Solved](https://img.shields.io/badge/Solved-19-00B8A3?style=flat-square)](#-刷题进度)
-[![Dinos](https://img.shields.io/badge/%F0%9F%A6%96-Insights-17-FFC01E?style=flat-square)](leetcode/editor/cn/doc/DINOS.md)
+[![Dinos](https://img.shields.io/badge/%F0%9F%A6%96-Insights-15-FFC01E?style=flat-square)](leetcode/editor/cn/doc/DINOS.md)
 [![Last Commit](https://img.shields.io/github/last-commit/0xc0a80401/Leetcode_vault1.0?style=flat-square&color=36BCF7&label=Last%20Commit)](https://github.com/0xc0a80401/Leetcode_vault1.0/commits)
 [![Status](https://img.shields.io/badge/Status-Active-36BCF7?style=flat-square)](#)
 
@@ -49,13 +49,13 @@
 
 | 项 | 数量 |
 | :--- | ---: |
-| 🦖 标记总数 | 17 |
+| 🦖 标记总数 | 15 |
 | 提炼后的独立洞察 | 12 |
 | 覆盖题目 | 8 / 21 |
 
 - 案例与提炼全表 → **[doc/DINOS.md](leetcode/editor/cn/doc/DINOS.md)**
 - 12 条独立洞察，按「语法写法 / 边界不变量 / 算法洞见 / 复杂度 / 类型精度」分五类整理
-- 同时记录了重复记账与 3 处待修问题
+- 同时记录了重复记账与尚未开写的题目
 
 ## 🧰 技术栈
 
@@ -104,7 +104,7 @@ Clion_leetcode/
 | 94 | 二叉树的中序遍历 | ![Easy](https://img.shields.io/badge/Easy-00B8A3?style=flat-square) | 递归 / 迭代（栈 + 指针） | ✅ | |
 | 98 | 验证二叉搜索树 | ![Medium](https://img.shields.io/badge/Medium-FFC01E?style=flat-square) | 中序遍历有序性 / 上下界 | ✅ | |
 | 102 | 二叉树的层序遍历 | ![Medium](https://img.shields.io/badge/Medium-FFC01E?style=flat-square) | BFS 队列 / DFS + depth 双视角 | ✅ | |
-| 104 | 二叉树的最大深度 | ![Easy](https://img.shields.io/badge/Easy-00B8A3?style=flat-square) | BFS 计层（函数名待修） | ⚠️ | |
+| 104 | 二叉树的最大深度 | ![Easy](https://img.shields.io/badge/Easy-00B8A3?style=flat-square) | 递归 / BFS 计层 | ✅ | |
 | 107 | 二叉树的层序遍历 II | ![Medium](https://img.shields.io/badge/Medium-FFC01E?style=flat-square) | BFS + `reverse` | ✅ | |
 | 111 | 二叉树的最小深度 | ![Easy](https://img.shields.io/badge/Easy-00B8A3?style=flat-square) | BFS 首个叶子，出队判定 | ✅ | 🦖 |
 | 116 | 填充每个节点的下一个右侧指针 | ![Medium](https://img.shields.io/badge/Medium-FFC01E?style=flat-square) | BFS 层内接 `next` | ✅ | 🦖🦖 |
@@ -117,10 +117,10 @@ Clion_leetcode/
 | 429 | N 叉树的层序遍历 | ![Medium](https://img.shields.io/badge/Medium-FFC01E?style=flat-square) | BFS + `children` 列表 | ✅ | |
 | 509 | 斐波那契数 | ![Easy](https://img.shields.io/badge/Easy-00B8A3?style=flat-square) | 递归 / 滚动变量 | ✅ | 🦖🦖 |
 | 515 | 在每个树行中找最大值 | ![Medium](https://img.shields.io/badge/Medium-FFC01E?style=flat-square) | BFS 每层 `max` | ✅ | |
-| 637 | 二叉树的层平均值 | ![Easy](https://img.shields.io/badge/Easy-00B8A3?style=flat-square) | BFS 每层 `sum / size` | ✅ | 🦖🦖🦖🦖🦖 |
+| 637 | 二叉树的层平均值 | ![Easy](https://img.shields.io/badge/Easy-00B8A3?style=flat-square) | BFS 每层 `sum / size` | ✅ | 🦖🦖🦖 |
 | 746 | 使用最小花费爬楼梯 | ![Easy](https://img.shields.io/badge/Easy-00B8A3?style=flat-square) | DP 两视角 / 滚动变量 | ✅ | |
 
-> ✅ 本地方案完整 · ⚠️ 能过但语义待修 · 🚧 空壳未写
+> ✅ 本地方案完整 · 🚧 空壳未写
 
 **覆盖**：树 14 · 动态规划 6 · 位运算 1
 **题面已拉取、尚未开写**：21 合并两个有序链表 · 24 两两交换链表中的节点 · 46 全排列
