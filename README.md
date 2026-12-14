@@ -1,4 +1,4 @@
-<div align="center">
+[README.md](README.md)<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=900&color=36BCF7&center=true&vCenter=true&width=780&lines=LeetCode+Vault+1.0+%F0%9F%9A%80;Keep+calm+and+solve+LeetCode;C%2B%2B+%C2%B7+Algorithms+%C2%B7+Data+Structures;One+problem+a+day+keeps+the+bugs+away" alt="Typing SVG" />
 
