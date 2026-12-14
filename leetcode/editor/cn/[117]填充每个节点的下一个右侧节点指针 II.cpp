@@ -77,7 +77,6 @@ public:
         if (root!=nullptr) {
             que.push(root);
         }
-
         while (!que.empty()) {
             int size=que.size();
             vector<int> vec;
