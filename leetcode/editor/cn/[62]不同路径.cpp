@@ -83,7 +83,7 @@ public:
         int denominator=m-1;
         int count=m-1;
         int t=m+n-2;
-        //🦖拍案叫绝的优化方式！
+        //🦖拍案叫绝的优化方式！直接除去优化算术大小
         while (count--) {
             numerator*=(t--);
             while (denominator!=0 && numerator%denominator==0) {
