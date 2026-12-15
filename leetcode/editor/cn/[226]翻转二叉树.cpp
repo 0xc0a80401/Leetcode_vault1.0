@@ -51,7 +51,7 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
-//法一递归比较好理解捏
+//法一递归（系统自动维护栈）
 // class Solution {
 // public:
 //     TreeNode* invertTree(TreeNode* root) {
@@ -69,16 +69,51 @@
 //     }
 // };
 
-//法二
+//法二 迭代法（手动维护栈）
 
+// class Solution {
+// public:
+//     TreeNode* invertTree(TreeNode* root) {
+//         if (root==nullptr) {
+//             return root;
+//         }
+//         //🦖空不影响编译，但是一般选择变量类型和变量名中间加一个空格
+//         stack<TreeNode*> st;
+//         st.push(root);
+//         while (!st.empty()) {
+//             TreeNode* m=st.top();
+//             st.pop();
+//             swap(m->left,m->right);
+//             if(m->right) st.push(m->right);
+//             if(m->left) st.push(m->left);
+//         }
+//         return root;
+//     }
+// };
+
+//法三 层序遍历来做
 class Solution {
 public:
     TreeNode* invertTree(TreeNode* root) {
-        if (root==nullptr) {
-            return root;
+        queue<TreeNode*> que;
+        if (root!=nullptr) {
+            que.push(root);
         }
-        stack
-
+        while (!que.empty()) {
+            int size=que.size();
+            for (int i = 0; i < size; ++i) {
+                TreeNode* m=que.front();
+                que.pop();
+                swap(m->left, m->right); // 节点处理
+                if (m->left) {
+                    que.push(m->left);
+                }
+                if (m->right) {
+                    que.push(m->right);
+                }
+            }
+        }
+        return root;
     }
 };
 
