@@ -1,30 +1,14 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=28\&pause=900\&color=36BCF7\&center=true\&vCenter=true\&width=780\&lines=LeetCode+Vault+1.1+%F0%9F%9A%80;Keep+calm+and+solve+LeetCode;C%2B%2B+%C2%B7+Algorithms+%C2%B7+Data+Structures;One+problem+a+day+keeps+the+bugs+away)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=28\&pause=900\&color=36BCF7\&center=true\&vCenter=true\&width=780\&lines=LeetCode+Vault+1.2+%F0%9F%9A%80;Keep+calm+and+solve+LeetCode;C%2B%2B+%C2%B7+Algorithms+%C2%B7+Data+Structures;One+problem+a+day+keeps+the+bugs+away)
 
-# LeetCode Vault 1.1
+# LeetCode Vault 1.2
 
 **C++ 题解 · 算法笔记 · 21 题 · 17 只恐龙 🦖**
 
-![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-
-![CMake](https://img.shields.io/badge/CMake-4.x-064F8C?style=for-the-badge\&logo=cmake\&logoColor=white)
-
-![CLion](https://img.shields.io/badge/CLion-2026.1-000000?style=for-the-badge\&logo=clion\&logoColor=white)
-
-![LeetCode](https://img.shields.io/badge/LeetCode-China-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-
-![Problems](https://img.shields.io/badge/Problems-21-36BCF7?style=flat-square)
-
+![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-4.x-064F8C?style=for-the-badge\&logo=cmake\&logoColor=white) ![CLion](https://img.shields.io/badge/CLion-2026.1-000000?style=for-the-badge\&logo=clion\&logoColor=white) ![LeetCode](https://img.shields.io/badge/LeetCode-China-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)![Problems](https://img.shields.io/badge/Problems-21-36BCF7?style=flat-square)
 ![Solved](https://img.shields.io/badge/Solved-18-00B8A3?style=flat-square)
-
-![Dinos](https://img.shields.io/badge/%F0%9F%A6%96-Insights-17-FFC01E?style=flat-square)
-
-![Last Commit](https://img.shields.io/github/last-commit/0xc0a80401/Leetcode_vault1.0?style=flat-square\&color=36BCF7\&label=Last%20Commit)
-
-![Status](https://img.shields.io/badge/Status-Active-36BCF7?style=flat-square)
+![Dinos](https://img.shields.io/badge/%F0%9F%A6%96-Insights-17-FFC01E?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/0xc0a80401/Leetcode_vault1.0?style=flat-square\&color=36BCF7\&label=Last%20Commit) ![Status](https://img.shields.io/badge/Status-Active-36BCF7?style=flat-square)
 
 <sub>用 CLion + LeetCode Editor 在本地刷题，Git 记录每一次思考。</sub>
 
@@ -34,7 +18,7 @@
 
 ## 🌌 关于这个仓库
 
-这里是 **本菜鸟** 的力扣刷题仓库。
+这里是 **本二星大斗师** 的力扣刷题仓库。
 
 > 洛谷 ACM 先停下，这里收录用 IDE 刷 LeetCode 的记录。
 
@@ -87,15 +71,17 @@ Clion_leetcode/
 ├── leetcode_common.h           # TreeNode / ListNode / 常用 STL
 ├── main.cpp
 └── leetcode/editor/cn/
+    └── core_note/             # 笔记精炼后记录在这里
+    ├── 🦀语法糖更新.md          # 凡是你没见过的语法糖都会更新在这里
     ├── [62]不同路径.cpp
     ├── [94]二叉树的中序遍历.cpp
     ├── [102]二叉树的层序遍历.cpp
     ├── [637]二叉树的层平均值.cpp
     ├── ...                     # 共 21 道题
     └── doc/
-        ├── DINOS.md            # 🦖 能力提升点索引（12 条洞察）
+        ├── DINOS.md            # 🦖 能力提升点索引（ai帮忙写）
         ├── content/            # 题面缓存
-        ├── note/               # 个人笔记
+        ├── note/               # leetcode插件对单个题目的笔记（插件生成）
         ├── solution/           # 站内题解缓存
         └── submission/         # 提交记录
 ```
