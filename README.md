@@ -6,9 +6,8 @@
 
 **C++ 题解 · 算法笔记 · 21 题 · 17 只恐龙 🦖**
 
-![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-4.x-064F8C?style=for-the-badge\&logo=cmake\&logoColor=white) ![CLion](https://img.shields.io/badge/CLion-2026.1-000000?style=for-the-badge\&logo=clion\&logoColor=white) ![LeetCode](https://img.shields.io/badge/LeetCode-China-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)![Problems](https://img.shields.io/badge/Problems-21-36BCF7?style=flat-square)
-![Solved](https://img.shields.io/badge/Solved-18-00B8A3?style=flat-square)
-![Dinos](https://img.shields.io/badge/%F0%9F%A6%96-Insights-17-FFC01E?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/0xc0a80401/Leetcode_vault1.0?style=flat-square\&color=36BCF7\&label=Last%20Commit) ![Status](https://img.shields.io/badge/Status-Active-36BCF7?style=flat-square)
+![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-4.x-064F8C?style=for-the-badge\&logo=cmake\&logoColor=white) ![CLion](https://img.shields.io/badge/CLion-2026.1-000000?style=for-the-badge\&logo=clion\&logoColor=white) ![LeetCode](https://img.shields.io/badge/LeetCode-China-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![Problems](https://img.shields.io/badge/Problems-21-36BCF7?style=flat-square) ![Solved](https://img.shields.io/badge/Solved-18-00B8A3?style=flat-square) ![Dinos](https://img.shields.io/badge/%F0%9F%A6%96-Insights-17-FFC01E?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/0xc0a80401/Leetcode_vault1.0?style=flat-square\&color=36BCF7\&label=Last%20Commit) ![Status](https://img.shields.io/badge/Status-Active-36BCF7?style=flat-square)
 
 <sub>用 CLion + LeetCode Editor 在本地刷题，Git 记录每一次思考。</sub>
 
