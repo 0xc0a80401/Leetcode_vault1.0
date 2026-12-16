@@ -69,4 +69,19 @@ public:
         return deepdeep;
     }
 };
+
+///法二 用递归dfs来做 左子树和右子树最大值
+// class Solution {
+// public:
+// int getdepth(TreeNode* node) {
+//     if (node == NULL) return 0;
+//     int leftdepth = getdepth(node->left);       // 左
+//     int rightdepth = getdepth(node->right);     // 右
+//     int depth = 1 + max(leftdepth, rightdepth); // 中
+//     return depth;
+// }
+// int maxDepth(TreeNode* root) {
+//     return getdepth(root);
+// }
+// };
 //leetcode submit region end(Prohibit modification and deletion)
