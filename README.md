@@ -1,13 +1,13 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=28\&pause=900\&color=36BCF7\&center=true\&vCenter=true\&width=780\&lines=LeetCode+Vault+1.2+%F0%9F%9A%80;Keep+calm+and+solve+LeetCode;C%2B%2B+%C2%B7+Algorithms+%C2%B7+Data+Structures;One+problem+a+day+keeps+the+bugs+away)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=900&color=36BCF7&center=true&vCenter=true&width=780&lines=LeetCode+Vault+1.2+%F0%9F%9A%80;Keep+calm+and+solve+LeetCode;C%2B%2B+%C2%B7+Algorithms+%C2%B7+Data+Structures;One+problem+a+day+keeps+the+bugs+away)
 
 # LeetCode Vault 1.2
 
-**C++ 题解 · 算法笔记 · 21 题 · 17 只恐龙 🦖**
+**C++ 题解 · 算法笔记 · 23 题 · 20 只恐龙 🦖**
 
-![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-4.x-064F8C?style=for-the-badge\&logo=cmake\&logoColor=white) ![CLion](https://img.shields.io/badge/CLion-2026.1-000000?style=for-the-badge\&logo=clion\&logoColor=white) ![LeetCode](https://img.shields.io/badge/LeetCode-China-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![Problems](https://img.shields.io/badge/Problems-21-36BCF7?style=flat-square) ![Solved](https://img.shields.io/badge/Solved-18-00B8A3?style=flat-square) ![Dinos](https://img.shields.io/badge/%F0%9F%A6%96-Insights-17-FFC01E?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/0xc0a80401/Leetcode_vault1.0?style=flat-square\&color=36BCF7\&label=Last%20Commit) ![Status](https://img.shields.io/badge/Status-Active-36BCF7?style=flat-square)
+![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-4.x-064F8C?style=for-the-badge&logo=cmake&logoColor=white) ![CLion](https://img.shields.io/badge/CLion-2026.1-000000?style=for-the-badge&logo=clion&logoColor=white) ![LeetCode](https://img.shields.io/badge/LeetCode-China-FFA116?style=for-the-badge&logo=leetcode&logoColor=black) ![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white)<br>
+![Problems](https://img.shields.io/badge/Problems-23-36BCF7?style=flat-square) ![Solved](https://img.shields.io/badge/Solved-20-00B8A3?style=flat-square) ![Dinos](https://img.shields.io/badge/%F0%9F%A6%96%20Insights-20-FFC01E?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/0xc0a80401/Leetcode_vault1.0?style=flat-square&color=36BCF7&label=Last%20Commit) ![Status](https://img.shields.io/badge/Status-Active-36BCF7?style=flat-square)
 
 <sub>用 CLion + LeetCode Editor 在本地刷题，Git 记录每一次思考。</sub>
 
@@ -40,18 +40,18 @@
 
 | 项        |     数量 |
 | :------- | -----: |
-| 🦖 标记总数  |     17 |
-| 提炼后的独立洞察 |     12 |
-| 覆盖题目     | 8 / 21 |
+| 🦖 标记总数  |     20 |
+| 提炼后的独立洞察 |     15 |
+| 覆盖题目     | 10 / 23 |
 
 - 案例与提炼全表 → **[doc/DINOS.md](leetcode/editor/cn/doc/DINOS.md)**
-- 12 条独立洞察，按「语法写法 / 边界不变量 / 算法洞见 / 复杂度 / 类型精度」分五类整理
-- 同时记录了重复记账与 3 处待修问题
+- 15 条独立洞察，按「语法写法 / 边界不变量 / 算法洞见 / 复杂度 / 类型精度」分五类整理
+- 同时记录了 5 处重复记账与 3 道空壳题（[98] / [343] / [3950]）
 
 ## 🧰 技术栈
 
 <div align="center">  
-  <img src="https://skillicons.dev/icons?i=cpp,cmake,git,github,windows,clion\&theme=dark" alt="Tech Stack" />  
+  <img src="https://skillicons.dev/icons?i=cpp,cmake,git,github,windows,clion&theme=dark" alt="Tech Stack" />  
 </div>
 
 | 工具                  | 用途                      |
@@ -70,13 +70,14 @@ Clion_leetcode/
 ├── leetcode_common.h           # TreeNode / ListNode / 常用 STL
 ├── main.cpp
 └── leetcode/editor/cn/
-    └── core_note/             # 笔记精炼后记录在这里
-    ├── 🦀语法糖更新.md          # 凡是你没见过的语法糖都会更新在这里
     ├── [62]不同路径.cpp
     ├── [94]二叉树的中序遍历.cpp
     ├── [102]二叉树的层序遍历.cpp
     ├── [637]二叉树的层平均值.cpp
-    ├── ...                     # 共 21 道题
+    ├── ...                     # 共 23 道题
+    ├── 🦀语法糖更新.md          # 凡是你没见过的语法糖都会更新在这里
+    ├── core_node/
+    │   └── 二叉树相关的整理.md   # 核心笔记：七伤拳谱总纲（DFS / BFS / 层序 / 翻转 / 对称）
     └── doc/
         ├── DINOS.md            # 🦖 能力提升点索引（ai帮忙写）
         ├── content/            # 题面缓存
@@ -96,6 +97,7 @@ Clion_leetcode/
 |  70  | 爬楼梯               |  Easy  | DP / 滚动变量                 |  ✅  |     🦖     |
 |  94  | 二叉树的中序遍历          |  Easy  | 1递归 / 2迭代（栈 + 指针）         |  ✅  |            |
 |  98  | 验证二叉搜索树           | Medium | —                         | 🚧  |            |
+| 101  | 对称二叉树              |  Easy  | 递归 / 队列成对 / 层序回文           |  ✅  |     🦖     |
 |  102 | 二叉树的层序遍历          | Medium | BFS 队列 / DFS + depth 双视角  |  ✅  |            |
 |  104 | 二叉树的最大深度          |  Easy  | BFS 计层（`maxDepth`）        |  ✅  |            |
 |  107 | 二叉树的层序遍历 II       | Medium | BFS + `reverse`           |  ✅  |            |
@@ -105,6 +107,7 @@ Clion_leetcode/
 |  144 | 二叉树的前序遍历          |  Easy  | 1递归 / 2迭代（栈，右先入）          |  ✅  |            |
 |  145 | 二叉树的后序遍历          |  Easy  | 1递归 / 2前序反转               |  ✅  |            |
 |  199 | 二叉树的右视图           | Medium | BFS 每层取尾（第一道 AC 的 Medium） |  ✅  |            |
+|  226 | 翻转二叉树              |  Easy  | 递归 / 手动栈 / BFS             |  ✅  |    🦖🦖    |
 |  343 | 整数拆分              | Medium | —                         | 🚧  |            |
 | 3950 | 恰好一对连续置位          |   New  | 位运算                       | 🚧  |            |
 |  429 | N 叉树的层序遍历         | Medium | BFS + `children` 列表       |  ✅  |            |
@@ -115,10 +118,10 @@ Clion_leetcode/
 
 > ✅ 本地方案完整 · ⚠️ 需小修 · 🚧 空壳未写
 
-**覆盖**：树 14 · 动态规划 6 · 位运算 1  
+**覆盖**：树 16 · 动态规划 6 · 位运算 1  
 **题面已拉取、尚未开写**：21 合并两个有序链表 · 24 两两交换链表中的节点 · 46 全排列
 
-## 🗂️ 12 条洞察速览
+## 🗂️ 15 条洞察速览
 
 | 分类      | 洞察                                                |    出处    |
 | :------ | :------------------------------------------------ | :------: |
@@ -126,12 +129,15 @@ Clion_leetcode/
 | A 语法写法  | `vector<int> dp[n+1]` 是数组不是 vector                |    509   |
 | A 语法写法  | `(*m).next` ≡ `m->next`，`.` 优先级高于 `*`             |    116   |
 | A 语法写法  | 求和不该 `pop_back` 吃掉容器                              |    637   |
+| A 语法写法  | 非 `void` 函数不能只写 `return;`，每个分支都要有返回值           |    226   |
+| A 语法写法  | 类型与变量名之间留空格：`TreeNode* m`                          |    226   |
 | B 边界不变量 | DP 除部分值减少计算大小                                     |    62    |
 | B 边界不变量 | BFS 最短解：叶子判定写在出队处                                 |    111   |
 | B 边界不变量 | `size = que.size()` 必须在 `while` 内取                |    637   |
 | B 边界不变量 | 禁止点/障碍 → 状态置 0，让转移自然吸收                            |    63    |
 | C 算法洞见  | 组合数边乘边约，防溢出免逆元                                    |    62    |
 | C 算法洞见  | 队列顺序本身是信息：队首即同层下一个                                |    116   |
+| C 算法洞见  | 回文判定用双指针收拢，别写 O(n²) 双层循环                           |    101   |
 | D 复杂度   | 两个滚动变量维护                                          | 70 / 509 |
 | E 类型精度  | 平均值先 `static_cast<double>` 再除学习了强制类型转换以外的手法       |    637   |
 
@@ -142,6 +148,7 @@ Clion_leetcode/
 - [x] 二叉树遍历：前 / 中 / 后（递归 + 迭代双写法）
 - [x] 二叉树层序：BFS 队列 / DFS + depth 两种视角
 - [x] 层序变体：右视图 · 层平均 · 层最大 · N 叉树 · `next` 指针
+- [x] 二叉树进阶：翻转（226，递归 / 手写栈 / BFS）· 对称（101，递归 / 队列成对 / 层序回文）
 - [x] DP 入门：斐波那契 · 爬楼梯 · 最小花费爬楼梯（滚动变量）
 - [x] DP 网格：不同路径 I / II
 - [ ] 整数拆分（343，DP + 数学）
@@ -182,18 +189,20 @@ flowchart LR
 ## 📈 GitHub 数据
 
 <div align="center">  
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=0xc0a80401\&repo=Leetcode_vault1.0\&theme=tokyonight\&hide_border=true\&show_owner=true" alt="Repo Stats" />  
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xc0a80401\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=6" alt="Top Languages" />  
+  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=0xc0a80401&repo=Leetcode_vault1.0&theme=tokyonight&hide_border=true&show_owner=true" alt="Repo Stats" />  
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xc0a80401&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />  
 </div>
 
 <div align="center">  
-  <img src="https://streak-stats.demolab.com?user=0xc0a80401\&theme=tokyonight\&hide_border=true" alt="GitHub Streak" />  
+  <img src="https://streak-stats.demolab.com?user=0xc0a80401&theme=tokyonight&hide_border=true" alt="GitHub Streak" />  
 </div>
 
 ## 📝 笔记
 
 - 题面缓存：`leetcode/editor/cn/doc/content/`
-- 个人笔记：`leetcode/editor/cn/doc/note/`（102 层序 / 746 两视角 DP / 94 中序）
+- 个人笔记：`leetcode/editor/cn/doc/note/`（102 层序 / 746 两视角 DP）
+- 核心笔记：`leetcode/editor/cn/core_node/二叉树相关的整理.md`（七伤拳谱：DFS / BFS、层序三写法、翻转、对称）
+- 语法糖：`leetcode/editor/cn/🦀语法糖更新.md`
 - 🦖 索引：`leetcode/editor/cn/doc/DINOS.md`
 - 每道题的思考过程也写在代码注释里，和代码一起提交
 
@@ -209,4 +218,4 @@ flowchart LR
 
 </div>
 
-![footer wave](https://capsule-render.vercel.app/api?type=waving\&color=0:36BCF7,100:8A2BE2\&height=100\&section=footer)
+![footer wave](https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:8A2BE2&height=100&section=footer)
