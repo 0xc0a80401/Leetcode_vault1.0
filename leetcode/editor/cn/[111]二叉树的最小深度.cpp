@@ -72,8 +72,34 @@ public:
     }
 };
 
+///法二 利用后序遍历 左右中 和最大深度还有一丢丢区别
 
-///法二 利用前序遍历 中左右 和最大深度还有一丢丢区别
+
+class Solution {
+public:
+    int getDepth(TreeNode* node) {
+        if (node == NULL) return 0;
+        int leftDepth = getDepth(node->left);           // 左
+        int rightDepth = getDepth(node->right);         // 右
+        // 中
+        // 当一个左子树为空，右不为空，这时并不是最低点
+        if (node->left == NULL && node->right != NULL) {
+            return 1 + rightDepth;
+        }
+        // 当一个右子树为空，左不为空，这时并不是最低点
+        if (node->left != NULL && node->right == NULL) {
+            return 1 + leftDepth;
+        }
+        int result = 1 + min(leftDepth, rightDepth);
+        return result;
+    }
+
+    int minDepth(TreeNode* root) {
+        return getDepth(root);
+    }
+};
+
+///法三 利用前序遍历 中左右 和最大深度还有一丢丢区别
 
 
 // class Solution {
