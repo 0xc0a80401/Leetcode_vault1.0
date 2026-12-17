@@ -70,7 +70,7 @@ public:
     }
 };
 
-///法二 用递归dfs来做 左子树和右子树最大值
+///法二 用递归dfs来做 左子树和右子树最大值 利用后序 左右中
 // class Solution {
 // public:
 // int getdepth(TreeNode* node) {
@@ -85,3 +85,43 @@ public:
 // }
 // };
 //leetcode submit region end(Prohibit modification and deletion)
+
+
+///法三 利用前序 中左右
+
+
+class Solution {
+public:
+    int result;
+    void getdepth(TreeNode* node,int depth) {
+        result=depth>result?depth:result;
+        //到叶子节点了就停下
+        if (node->left==nullptr&&node->right==nullptr) {
+            return ;
+        }
+        if (node->left) {
+            depth++;
+            getdepth(node->left,depth);
+            depth--;//回到上一层
+        }
+
+        if (node->right) {
+            depth++;
+            getdepth(node->right,depth);
+            depth--;//回到上一层
+        }
+        return ;
+    }
+
+    int maxDepth(TreeNode* root) {
+        result=0;
+        if (root==nullptr) {
+            return  0;
+        }
+        getdepth(root,1);
+        return result;
+    }
+};
+
+
+

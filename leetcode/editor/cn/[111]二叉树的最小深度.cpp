@@ -71,4 +71,40 @@ public:
         return deepdeep;
     }
 };
+
+
+///法二 利用前序遍历 中左右 和最大深度还有一丢丢区别
+
+
+// class Solution {
+// private:
+//     int result;
+//     void getdepth(TreeNode* node, int depth) {
+//         // 函数递归终止条件
+//         if (node == nullptr) {
+//             return;
+//         }
+//         // 中，处理逻辑：判断是不是叶子结点
+//         if (node -> left == nullptr && node->right == nullptr) {
+//             result = min(result, depth);
+//         }
+//         if (node->left) { // 左
+//             getdepth(node->left, depth + 1);
+//         }
+//         if (node->right) { // 右
+//             getdepth(node->right, depth + 1);
+//         }
+//         return ;
+//     }
+//
+// public:
+//     int minDepth(TreeNode* root) {
+//         if (root == nullptr) {
+//             return 0;
+//         }
+//         result = INT_MAX;
+//         getdepth(root, 1);
+//         return result;
+//     }
+// };
 //leetcode submit region end(Prohibit modification and deletion)
