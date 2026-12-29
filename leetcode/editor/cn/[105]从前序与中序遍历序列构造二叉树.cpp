@@ -47,53 +47,43 @@
  * };
  */
 class Solution {
-public:
-    TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
-        
-    }
-};
-//leetcode submit region end(Prohibit modification and deletion)
-class Solution {
 private:
-    TreeNode* traversal (vector<int>& inorder, int inorderBegin, int inorderEnd, vector<int>& preorder, int preorderBegin, int preorderEnd) {
-        if (preorderBegin == preorderEnd) return NULL;
-
-        int rootValue = preorder[preorderBegin]; // 注意用preorderBegin 不要用0
-        TreeNode* root = new TreeNode(rootValue);
-
-        if (preorderEnd - preorderBegin == 1) return root;
-
-        int delimiterIndex;
-        for (delimiterIndex = inorderBegin; delimiterIndex < inorderEnd; delimiterIndex++) {
-            if (inorder[delimiterIndex] == rootValue) break;
+    TreeNode* traversal(vector<int>& preorder,vector<int>& inorder) {
+        if (preorder.size()==0) {
+            return nullptr;
         }
-        // 切割中序数组
-        // 中序左区间，左闭右开[leftInorderBegin, leftInorderEnd)
-        int leftInorderBegin = inorderBegin;
-        int leftInorderEnd = delimiterIndex;
-        // 中序右区间，左闭右开[rightInorderBegin, rightInorderEnd)
-        int rightInorderBegin = delimiterIndex + 1;
-        int rightInorderEnd = inorderEnd;
+        int rootvalue=preorder[0];
+        TreeNode* root=new TreeNode(rootvalue);
 
-        // 切割前序数组
-        // 前序左区间，左闭右开[leftPreorderBegin, leftPreorderEnd)
-        int leftPreorderBegin =  preorderBegin + 1;
-        int leftPreorderEnd = preorderBegin + 1 + delimiterIndex - inorderBegin; // 终止位置是起始位置加上中序左区间的大小size
-        // 前序右区间, 左闭右开[rightPreorderBegin, rightPreorderEnd)
-        int rightPreorderBegin = preorderBegin + 1 + (delimiterIndex - inorderBegin);
-        int rightPreorderEnd = preorderEnd;
+        if (preorder.size()==1) {
+            return root;
+        }
 
-        root->left = traversal(inorder, leftInorderBegin, leftInorderEnd,  preorder, leftPreorderBegin, leftPreorderEnd);
-        root->right = traversal(inorder, rightInorderBegin, rightInorderEnd, preorder, rightPreorderBegin, rightPreorderEnd);
+        int meiguoduizhang=0;
+        for (; meiguoduizhang <inorder.size() ; ++meiguoduizhang) {
+            if (inorder[meiguoduizhang]==rootvalue) {
+                break;
+            }
+        }
+
+        vector<int> leftInorder(inorder.begin(),inorder.begin()+meiguoduizhang);
+        vector<int> rightInorder(inorder.begin()+meiguoduizhang+1,inorder.end());
+
+        //不会写
+        //postorder.resize(postorder.size() - 1);
+
+
+        vector<int>leftPreorder(preorder.begin()+1,preorder.begin()+leftInorder.size()+1);
+        vector<int>rightPreorder(preorder.begin()+leftInorder.size()+1,preorder.end());
+
+        root->left=traversal(leftPreorder,leftInorder);
+        root->right=traversal(rightPreorder,rightInorder);
 
         return root;
     }
-
 public:
     TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
-        if (inorder.size() == 0 || preorder.size() == 0) return NULL;
-
-        // 参数坚持左闭右开的原则
-        return traversal(inorder, 0, inorder.size(), preorder, 0, preorder.size());
+       return  traversal(preorder,inorder);
     }
 };
+//leetcode submit region end(Prohibit modification and deletion)

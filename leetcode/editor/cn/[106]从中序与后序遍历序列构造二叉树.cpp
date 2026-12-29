@@ -63,16 +63,17 @@ private:
         int meiguoduizhang=0;
         for (; meiguoduizhang < inorder.size(); ++meiguoduizhang) {
             if (inorder[meiguoduizhang]==rootValue) {
+                //🦖break只是跳出他这一层的for 或者switch
                 break;
             }
         }
         //切割中序
-        //🦖
+        //🦖std::vector 有一个构造函数重载
         vector<int> leftInorder(inorder.begin(), inorder.begin() + meiguoduizhang);
         vector<int> rightInorder(inorder.begin() + meiguoduizhang + 1, inorder.end());
 
         //切割后续前要舍弃末尾元素
-        //🦖
+        //🦖resize函数
         postorder.resize(postorder.size() - 1);
 
         //切割后续
@@ -86,6 +87,8 @@ private:
         root->left = traversal(leftInorder, leftPostorder);
         root->right = traversal(rightInorder, rightPostorder);
 
+        //🦖递归
+        //`return root;` 返回的是**当前这一层递归函数刚刚新建出来的那个子树的根节点指针**，上层拿到这个指针，挂到 `root->left` 或者 `root->right`。
         return root;
     }
 public:
