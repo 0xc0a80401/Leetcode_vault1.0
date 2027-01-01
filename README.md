@@ -4,10 +4,10 @@
 
 # LeetCode Vault 1.2
 
-**C++ 题解 · 算法笔记 · 23 题 · 20 只恐龙 🦖**
+**C++ 题解 · 算法笔记 · 33 题 · 31 只恐龙 🦖**
 
 ![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-4.x-064F8C?style=for-the-badge&logo=cmake&logoColor=white) ![CLion](https://img.shields.io/badge/CLion-2026.1-000000?style=for-the-badge&logo=clion&logoColor=white) ![LeetCode](https://img.shields.io/badge/LeetCode-China-FFA116?style=for-the-badge&logo=leetcode&logoColor=black) ![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white)<br>
-![Problems](https://img.shields.io/badge/Problems-23-36BCF7?style=flat-square) ![Solved](https://img.shields.io/badge/Solved-20-00B8A3?style=flat-square) ![Dinos](https://img.shields.io/badge/%F0%9F%A6%96%20Insights-20-FFC01E?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/0xc0a80401/Leetcode_vault1.0?style=flat-square&color=36BCF7&label=Last%20Commit) ![Status](https://img.shields.io/badge/Status-Active-36BCF7?style=flat-square)
+![Problems](https://img.shields.io/badge/Problems-33-36BCF7?style=flat-square) ![Solved](https://img.shields.io/badge/Solved-30-00B8A3?style=flat-square) ![Dinos](https://img.shields.io/badge/%F0%9F%A6%96%20Insights-31-FFC01E?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/0xc0a80401/Leetcode_vault1.0?style=flat-square&color=36BCF7&label=Last%20Commit) ![Status](https://img.shields.io/badge/Status-Active-36BCF7?style=flat-square)
 
 <sub>用 CLion + LeetCode Editor 在本地刷题，Git 记录每一次思考。</sub>
 
@@ -40,13 +40,13 @@
 
 | 项        |     数量 |
 | :------- | -----: |
-| 🦖 标记总数  |     20 |
-| 提炼后的独立洞察 |     15 |
-| 覆盖题目     | 10 / 23 |
+| 🦖 标记总数  |     31 |
+| 提炼后的独立洞察 |     24 |
+| 覆盖题目     | 15 / 33 |
 
 - 案例与提炼全表 → **[doc/DINOS.md](leetcode/editor/cn/doc/DINOS.md)**
-- 15 条独立洞察，按「语法写法 / 边界不变量 / 算法洞见 / 复杂度 / 类型精度」分五类整理
-- 同时记录了 5 处重复记账与 3 道空壳题（[98] / [343] / [3950]）
+- 24 条独立洞察，按「语法写法 / 边界不变量 / 算法洞见 / 复杂度 / 类型精度」分五类整理
+- 同时记录了 7 处重复记账与 3 道空壳题（[98] / [343] / [3950]）
 
 ## 🧰 技术栈
 
@@ -66,7 +66,7 @@
 
 ```text
 Clion_leetcode/
-├── CMakeLists.txt              # 自动收集所有题目文件
+├── CMakeLists.txt              # CMake 构建配置（当前可执行目标为 [70]）
 ├── leetcode_common.h           # TreeNode / ListNode / 常用 STL
 ├── main.cpp
 └── leetcode/editor/cn/
@@ -74,10 +74,11 @@ Clion_leetcode/
     ├── [94]二叉树的中序遍历.cpp
     ├── [102]二叉树的层序遍历.cpp
     ├── [637]二叉树的层平均值.cpp
-    ├── ...                     # 共 23 道题
+    ├── ...                     # 共 33 道题
     ├── 🦀语法糖更新.md          # 凡是你没见过的语法糖都会更新在这里
     ├── core_node/
-    │   └── 二叉树相关的整理.md   # 核心笔记：七伤拳谱总纲（DFS / BFS / 层序 / 翻转 / 对称）
+    │   ├── 二叉树相关的整理.md   # 核心笔记：七伤拳谱总纲（DFS / BFS / 层序 / 深度 / 翻转 / 对称）
+    │   └── private的整理.md      # 核心笔记：public / private 的职责划分
     └── doc/
         ├── DINOS.md            # 🦖 能力提升点索引（ai帮忙写）
         ├── content/            # 题面缓存
@@ -99,29 +100,39 @@ Clion_leetcode/
 |  98  | 验证二叉搜索树           | Medium | —                         | 🚧  |            |
 | 101  | 对称二叉树              |  Easy  | 递归 / 队列成对 / 层序回文           |  ✅  |     🦖     |
 |  102 | 二叉树的层序遍历          | Medium | BFS 队列 / DFS + depth 双视角  |  ✅  |            |
-|  104 | 二叉树的最大深度          |  Easy  | BFS 计层（`maxDepth`）        |  ✅  |            |
+|  104 | 二叉树的最大深度          |  Easy  | BFS 计层 / 后序递归 / 前序 depth  |  ✅  |            |
+| 105  | 从前序与中序遍历序列构造二叉树 | Medium | 递归 / 前序定根 + 中序切分         |  ✅  |            |
+| 106  | 从中序与后序遍历序列构造二叉树 | Medium | 递归 / 后序定根 + 中序切分         |  ✅  | 🦖🦖🦖🦖🦖🦖 |
 |  107 | 二叉树的层序遍历 II       | Medium | BFS + `reverse`           |  ✅  |            |
-|  111 | 二叉树的最小深度          |  Easy  | BFS 首个叶子，出队判定             |  ✅  |     🦖     |
+| 110  | 平衡二叉树             |  Easy  | 后序求高度 / -1 提前剪枝           |  ✅  |            |
+|  111 | 二叉树的最小深度          |  Easy  | BFS 首个叶子 / 后序递归 / 前序 depth |  ✅  |     🦖     |
+| 112  | 路径总和              |  Easy  | 递归 / 栈存（节点，路径和）          |  ✅  |            |
+| 113  | 路径总和 II           | Medium | DFS 回溯 / `path` + `res`      |  ✅  |     🦖     |
 |  116 | 填充每个节点的下一个右侧指针    | Medium | BFS 层内接 `next`            |  ✅  |    🦖🦖    |
 |  117 | 填充每个节点的下一个右侧指针 II | Medium | 同上，非完美树同样成立               |  ✅  |    🦖🦖    |
 |  144 | 二叉树的前序遍历          |  Easy  | 1递归 / 2迭代（栈，右先入）          |  ✅  |            |
 |  145 | 二叉树的后序遍历          |  Easy  | 1递归 / 2前序反转               |  ✅  |            |
 |  199 | 二叉树的右视图           | Medium | BFS 每层取尾（第一道 AC 的 Medium） |  ✅  |            |
+| 222  | 完全二叉树的节点个数        | Medium | BFS 逐层计数                  |  ✅  |            |
 |  226 | 翻转二叉树              |  Easy  | 递归 / 手动栈 / BFS             |  ✅  |    🦖🦖    |
+|  257 | 二叉树的所有路径           |  Easy  | DFS 回溯 + 迭代栈              |  ✅  |     🦖     |
 |  343 | 整数拆分              | Medium | —                         | 🚧  |            |
 | 3950 | 恰好一对连续置位          |   New  | 位运算                       | 🚧  |            |
+|  404 | 左叶子之和             |  Easy  | 迭代栈 / 递归                   |  ✅  |            |
 |  429 | N 叉树的层序遍历         | Medium | BFS + `children` 列表       |  ✅  |            |
 |  509 | 斐波那契数             |  Easy  | 递归 / 滚动变量                 |  ✅  |    🦖🦖    |
+|  513 | 找树左下角的值           | Medium | BFS 每层第一个                 |  ✅  |     🦖     |
 |  515 | 在每个树行中找最大值        | Medium | BFS 每层 `max`              |  ✅  |            |
 |  637 | 二叉树的层平均值          |  Easy  | BFS 每层 `sum / size`       |  ✅  | 🦖🦖🦖🦖🦖 |
+|  654 | 最大二叉树             | Medium | 递归 / 最大值下标切区间             |  ✅  |    🦖🦖    |
 |  746 | 使用最小花费爬楼梯         |  Easy  | DP 两视角 / 滚动变量             |  ✅  |            |
 
 > ✅ 本地方案完整 · ⚠️ 需小修 · 🚧 空壳未写
 
-**覆盖**：树 16 · 动态规划 6 · 位运算 1  
-**题面已拉取、尚未开写**：21 合并两个有序链表 · 24 两两交换链表中的节点 · 46 全排列
+**覆盖**：树 26 · 动态规划 6 · 位运算 1<br>
+**只拉了题面、未建题解文件**：21 合并两个有序链表 · 24 两两交换链表中的节点 · 46 全排列
 
-## 🗂️ 15 条洞察速览
+## 🗂️ 24 条洞察速览
 
 | 分类      | 洞察                                                |    出处    |
 | :------ | :------------------------------------------------ | :------: |
@@ -131,13 +142,22 @@ Clion_leetcode/
 | A 语法写法  | 求和不该 `pop_back` 吃掉容器                              |    637   |
 | A 语法写法  | 非 `void` 函数不能只写 `return;`，每个分支都要有返回值           |    226   |
 | A 语法写法  | 类型与变量名之间留空格：`TreeNode* m`                          |    226   |
+| A 语法写法  | `break` 只跳出当前这一层循环                               |    106   |
+| A 语法写法  | `vector(first, last)` 迭代器区间构造，左闭右开                 |    106   |
+| A 语法写法  | `resize(n)` 调整长度：缩短时从末尾截断                        |    106   |
+| A 语法写法  | 数字转字符串用 `to_string`，不能 `static_cast<string>`        |    257   |
 | B 边界不变量 | DP 除部分值减少计算大小                                     |    62    |
 | B 边界不变量 | BFS 最短解：叶子判定写在出队处                                 |    111   |
 | B 边界不变量 | `size = que.size()` 必须在 `while` 内取                |    637   |
 | B 边界不变量 | 禁止点/障碍 → 状态置 0，让转移自然吸收                            |    63    |
+| B 边界不变量 | 共享状态手动回溯；值传递参数自动恢复                          |    113   |
 | C 算法洞见  | 组合数边乘边约，防溢出免逆元                                    |    62    |
 | C 算法洞见  | 队列顺序本身是信息：队首即同层下一个                                |    116   |
 | C 算法洞见  | 回文判定用双指针收拢，别写 O(n²) 双层循环                           |    101   |
+| C 算法洞见  | 后序末尾定根，中序切分左右                                     |    106   |
+| C 算法洞见  | 构造树：递归返回子树根，父节点负责挂接                            |    106   |
+| C 算法洞见  | 最大二叉树：最大值下标切左右区间                                 |    654   |
+| C 算法洞见  | BFS 最后一层的第一个就是左下角                                 |    513   |
 | D 复杂度   | 两个滚动变量维护                                          | 70 / 509 |
 | E 类型精度  | 平均值先 `static_cast<double>` 再除学习了强制类型转换以外的手法       |    637   |
 
@@ -149,6 +169,9 @@ Clion_leetcode/
 - [x] 二叉树层序：BFS 队列 / DFS + depth 两种视角
 - [x] 层序变体：右视图 · 层平均 · 层最大 · N 叉树 · `next` 指针
 - [x] 二叉树进阶：翻转（226，递归 / 手写栈 / BFS）· 对称（101，递归 / 队列成对 / 层序回文）
+- [x] 构造二叉树：105 前序 + 中序 · 106 中序 + 后序 · 654 最大二叉树
+- [x] 路径问题：112 路径总和 · 113 路径总和 II（回溯）· 257 所有路径
+- [x] 二叉树递归进阶：110 平衡二叉树 · 222 节点个数 · 404 左叶子之和 · 513 左下角
 - [x] DP 入门：斐波那契 · 爬楼梯 · 最小花费爬楼梯（滚动变量）
 - [x] DP 网格：不同路径 I / II
 - [ ] 整数拆分（343，DP + 数学）
@@ -200,9 +223,10 @@ flowchart LR
 ## 📝 笔记
 
 - 题面缓存：`leetcode/editor/cn/doc/content/`
-- 个人笔记：`leetcode/editor/cn/doc/note/`（102 层序 / 746 两视角 DP）
-- 核心笔记：`leetcode/editor/cn/core_node/二叉树相关的整理.md`（七伤拳谱：DFS / BFS、层序三写法、翻转、对称）
-- 语法糖：`leetcode/editor/cn/🦀语法糖更新.md`
+- 个人笔记：`leetcode/editor/cn/doc/note/`（102 层序 / 104 最大最小深度四写法 / 746 两视角 DP）
+- 核心笔记：`leetcode/editor/cn/core_node/二叉树相关的整理.md`（七伤拳谱：DFS / BFS、层序、深度、翻转、对称）
+- 核心笔记：`leetcode/editor/cn/core_node/private的整理.md`（`public` / `private` 的职责划分）
+- 语法糖：`leetcode/editor/cn/🦀语法糖更新.md`（pair 栈、vector 区间构造 / resize、to_string 等）
 - 🦖 索引：`leetcode/editor/cn/doc/DINOS.md`
 - 每道题的思考过程也写在代码注释里，和代码一起提交
 
